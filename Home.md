@@ -1,1 +1,1 @@
-Welcome to the cachtrimun wiki!
+Welcome to the cachtrimun wiki!![cach tri mun](https://media.licdn.com/media/AAIABADGAAoAAQAAAAAAAA7qAAAAJGY1NWQ1MGIwLTExYjktNGI0ZC1hYmY1LTlmMzBmYjUwNTNhNw.jpg)
